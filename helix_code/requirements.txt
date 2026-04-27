@@ -1,7 +1,7 @@
 # [FACT] Constitutional Guardian - Core Dependencies
 # [HYPOTHESIS] Pinning major versions ensures production stability
 
-fastapi>=0.100.0
+fastapi>=0.136.1
 uvicorn>=0.23.0
 websockets>=11.0
 google-genai>=0.1.0
