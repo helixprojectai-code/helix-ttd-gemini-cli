@@ -1,4 +1,4 @@
-﻿name: Audio Security Fast Checks
+name: Audio Security Fast Checks
 
 on:
   pull_request:
@@ -18,7 +18,7 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Python
         uses: actions/setup-python@v5
